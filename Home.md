@@ -26,7 +26,7 @@ For this project we worked as a group and divided up problems to do. Each proble
 
 ![](https://github.com/AsharGit/Python-Project1/blob/master/Documentation/Task4/output1.png)
 
-5.The last problem allowed us to choose any data set available online with numerical and non-numerical features. We are asked to use exploratory data analysis, 3 classification algorithms and SVM with linear, non-linear kernel on the data set to compare the performance of these tests.
+5. The last problem allowed us to choose any data set available online with numerical and non-numerical features. We are asked to use exploratory data analysis, 3 classification algorithms and SVM with linear, non-linear kernel on the data set to compare the performance of these tests.
 
 ![](https://github.com/AsharGit/Python-Project1/blob/master/Documentation/Task5/output1.png)
 ![](https://github.com/AsharGit/Python-Project1/blob/master/Documentation/Task5/output2.png)
